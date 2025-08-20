@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Home</title>
+  <meta name="description" content="Personal academic-style homepage with about, news, publications, repositories, and CV." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">●</span> <span class="brand-text">Your Name</span></a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" id="navToggle">Menu</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#about" class="active">about</a></li>
+          <li><a href="#news">news</a></li>
+          <li><a href="#publications">publications</a></li>
+          <li><a href="#repositories">repositories</a></li>
+          <li><a href="#cv">cv</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌓</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / About -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h1>Your Name</h1>
+          <p class="muted">Your Title or Program</p>
+          <p>
+            This is a short bio paragraph. Describe your research interests or professional focus in one or two crisp sentences.
+            Keep it concise and human. You can add your location and affiliation here.
+          </p>
+          <ul class="info">
+            <li><strong>Affiliation:</strong> Example University</li>
+            <li><strong>Location:</strong> City, Country</li>
+            <li><strong>Email:</strong> <a href="mailto:you@example.com">you@example.com</a></li>
+          </ul>
+          <div class="cta-row">
+            <a class="button" href="#publications">View publications</a>
+            <a class="button ghost" href="#cv">Download CV</a>
+          </div>
+        </div>
+        <div class="card photo">
+          <img src="assets/placeholder-profile.svg" alt="Portrait placeholder" />
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="section alt">
+      <div class="container">
+        <h2>news</h2>
+        <ul class="timeline" aria-label="Recent updates">
+          <li>
+            <time datetime="2025-08-01">Aug 1, 2025</time>
+            <span>Submitted a manuscript on large-scale circulation.</span>
+          </li>
+          <li>
+            <time datetime="2025-05-10">May 10, 2025</time>
+            <span>Presented at the Ocean Sciences Meeting.</span>
+          </li>
+          <li>
+            <time datetime="2024-11-02">Nov 2, 2024</time>
+            <span>Released a Python package for regional model setup.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+      <div class="container">
+        <h2>selected publications</h2>
+        <div class="cards">
+          <article class="card pub">
+            <img src="assets/placeholder-figure.svg" alt="" />
+            <div class="card-body">
+              <h3>Surface heating steers planetary-scale ocean circulation</h3>
+              <p class="authors">A. Author, B. Collaborator, <strong>Your Name</strong></p>
+              <p class="venue">Journal of Examples, 2023</p>
+              <div class="links">
+                <a href="#" aria-label="Read paper PDF">paper</a>
+                <a href="#" aria-label="View code repository">code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card pub">
+            <img src="assets/placeholder-figure.svg" alt="" />
+            <div class="card-body">
+              <h3>Regional-MOM6: automatic regional configurations</h3>
+              <p class="authors">C. Author, D. Author, <strong>Your Name</strong></p>
+              <p class="venue">Journal of Open Source Software, 2024</p>
+              <div class="links">
+                <a href="#" aria-label="Read paper">paper</a>
+                <a href="#" aria-label="GitHub repository">code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Repositories -->
+    <section id="repositories" class="section alt">
+      <div class="container">
+        <h2>repositories</h2>
+        <div class="cards three">
+          <article class="card repo">
+            <h3><a href="#">ocean-gyres</a></h3>
+            <p class="muted">Tools for analyzing wind and heat flux impacts on gyre circulation.</p>
+            <ul class="meta">
+              <li>Python</li><li>MIT</li><li>⭐ 120</li>
+            </ul>
+          </article>
+          <article class="card repo">
+            <h3><a href="#">regional-mom6</a></h3>
+            <p class="muted">Generate regional MOM6 configurations automatically.</p>
+            <ul class="meta">
+              <li>Python</li><li>JOSS</li><li>⭐ 80</li>
+            </ul>
+          </article>
+          <article class="card repo">
+            <h3><a href="#">flux-budgets</a></h3>
+            <p class="muted">Compute heat, carbon, and oxygen budgets from model output.</p>
+            <ul class="meta">
+              <li>Python</li><li>GPL-3.0</li><li>⭐ 35</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>cv</h2>
+          <p>Keep a PDF in your repo and link it here.</p>
+          <a class="button" href="assets/CV.pdf" download>Download CV (PDF)</a>
+        </div>
+        <div class="card">
+          <h3>At a glance</h3>
+          <ul class="glance">
+            <li><strong>PhD</strong> — Climate & Fluid Physics</li>
+            <li><strong>Focus</strong> — Gyres, winds, heat flux</li>
+            <li><strong>Next</strong> — Postdoc, Princeton (example)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. Built with vanilla HTML/CSS/JS. Inspired by the al-folio layout.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
